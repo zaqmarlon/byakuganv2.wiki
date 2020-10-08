@@ -1,0 +1,1 @@
+Como preparar o repositório local
